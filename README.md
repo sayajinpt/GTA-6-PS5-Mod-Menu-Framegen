@@ -3,6 +3,22 @@
 
 mod menu for gta 6 ps5
 
+install "saya_modmenu.elf" using payload manager
+
+unzip thumbs folder. 
+
+copy thumbs folder to "/data/saya"
+
+copy lossless.pack to "/data/lpz"
+
+load the payload
+
+wait notification
+
+open the game
+
+mod menu acessible by pressing L3+UP
+
 <img width="3840" height="2160" alt="1 (3)" src="https://github.com/user-attachments/assets/58a67af6-47ba-4a3e-a8c8-f495a9d1aa95" />
 
 <img width="3840" height="2160" alt="1 (5)" src="https://github.com/user-attachments/assets/52a3635d-7a98-4621-b5f6-342b8093f0e1" />
